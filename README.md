@@ -1,4 +1,4 @@
-# Pokémon Card Info App
+# PokIdentifier
 
 This is our capstone project for CSI-4999. This is a webapp where the user is able to upload a photo of a Pokemon card and get the card's info back. We do this by using the method outlined in Didier Lopes' project and paper [PokVault Rev](https://didierrlopes.github.io/pokemon-card-scanner-paper/). 
 
